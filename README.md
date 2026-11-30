@@ -1,6 +1,23 @@
-# Vellum
+<div align="center">
+<!-- <img src="assets/icon.svg" height="64"> -->
 
-A translucent, monochrome theme with pastel accents.
+  # Vellum Theme
+
+  A  monochrome theme with pastel accents.
+
+  <picture style="max-width: 600px;">
+    <source media="(prefers-color-scheme: dark)"
+            srcset="assets/vellum-dark.webp"/>
+    <source srcset="assets/vellum-light.webp"/>
+    <img src="assets/vellum-light.webp"
+         alt="Vellum Banner.">
+  </picture>
+</div>
+
+<br>
+
+> [!NOTE]
+> Vellum is in **early development**.
 
 Vellum keeps a neutral, cool background and uses low-saturation ANSI colors with clearly separated hues. Menus and TUIs (btop, lazygit, yazi, fzf, nvim) can tell every state apart without losing the monochrome look.
 
