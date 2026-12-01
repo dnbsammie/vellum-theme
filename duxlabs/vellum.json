@@ -1,0 +1,48 @@
+{
+  "id": "vellum",
+  "name": "Vellum",
+  "version": "1.0.0",
+  "author": "dnbsammie",
+  "description": "A monochrome theme with pastel accents.",
+  "dark": {
+    "name": "Vellum Dark"
+  },
+  "light": {
+    "name": "Vellum Light"
+  },
+  "variants": {
+    "type": "multi",
+    "defaults": {
+      "dark": { "variant": "opaque" },
+      "light": { "vairant": "opaque" }
+    },
+    "variant": [
+      {
+        "id": "opaque",
+        "name": "Opaque",
+        "dark": {
+        }
+      },
+      {
+        "id": "high contrast",
+        "name": "High Contrast",
+        "dark": {
+
+        }
+      },
+      {
+        "id": "opaque",
+        "name": "Opaque",
+        "light": {
+        }
+      },
+      {
+        "id": "high contrast",
+        "name": "High Contrast",
+        "light": {
+
+        }
+      }
+    ]
+  }
+}

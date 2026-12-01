@@ -1,0 +1,61 @@
+{
+  "manifest_version": 1,
+  "name": "Vellum",
+  "version": "1.0",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "dnbsammie"
+    }
+  },
+  "theme": {
+    "colors": {
+      "frame": "#131315",
+      "tab_background_text": "",
+      "tab_selected": "#2b303c",
+      "tab_text": "#ffffff",
+      "toolbar": "#222630",
+      "toolbar_text": "#e6e9ef",
+      "toolbar_field": "#14171d",
+      "toolbar_field_text": "#ffffff",
+      "toolbar_field_border": "#2a2a2a",
+      "toolbar_field_focus": "#131315",
+      "toolbar_field_border_focus": "#595c62",
+      "toolbar_field_highlight": "#424753",
+      "toolbar_field_highlight_text": "#e4e2e3",
+      "sidebar": "#1f1f21",
+      "sidebar_text": "#e4e2e3",
+      "sidebar_border": "#2a2a2a",
+      "popup": "#1f1f21",
+      "popup_text": "#e4e2e3",
+      "popup_border": "#595c62",
+      "popup_highlight": "#424753",
+      "popup_highlight_text": "#e4e2e3"
+    }
+  },
+  "dark_theme": {
+    "colors": {
+      "frame": "#131315",
+      "tab_background_text": "#a2a5ad",
+      "tab_selected": "#424753",
+      "tab_text": "#e4e2e3",
+      "tab_line": "#595c62",
+      "toolbar": "#1f1f21",
+      "toolbar_text": "#e4e2e3",
+      "toolbar_field": "#131315",
+      "toolbar_field_text": "#e4e2e3",
+      "toolbar_field_border": "#2a2a2a",
+      "toolbar_field_focus": "#131315",
+      "toolbar_field_border_focus": "#595c62",
+      "toolbar_field_highlight": "#424753",
+      "toolbar_field_highlight_text": "#e4e2e3",
+      "sidebar": "#1f1f21",
+      "sidebar_text": "#e4e2e3",
+      "sidebar_border": "#2a2a2a",
+      "popup": "#1f1f21",
+      "popup_text": "#e4e2e3",
+      "popup_border": "#595c62",
+      "popup_highlight": "#424753",
+      "popup_highlight_text": "#e4e2e3"
+    }
+  }
+}

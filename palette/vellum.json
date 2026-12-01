@@ -1,0 +1,17 @@
+{
+  "name": "Vellum",
+  "base": {
+    "background": "#131315",
+    "foreground": "#e4e2e3",
+    "cursor": "#ffffff",
+    "selection_bg": "#424753",
+    "selection_fg": "#e4e2e3"
+  },
+  "hues": { "red": 355, "yellow": 48, "green": 107, "cyan": 185, "blue": 220, "magenta": 290 },
+  "variants": {
+    "normal": { "s": 75, "l": 70 },
+    "bright": { "s": 80, "l": 80 },
+    "dim":    { "s": 60, "l": 60 }
+  },
+  "neutrals": { "black": "#2a2a2a", "bright_black": "#595c62", "white": "#eff4ff", "bright_white": "#f8faff", "dim_black": "#1f1f21", "dim_white": "#a2a5ad" }
+}
